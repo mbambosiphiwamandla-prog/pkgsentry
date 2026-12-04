@@ -1,0 +1,9 @@
+# Synthetic example: every problem here is planted on purpose.
+--extra-index-url http://pypi.internal.example/simple
+requests
+flask>=2.0
+reqeusts==2.31.0
+djang0==4.2
+numpy==1.26.4
+cryptography==42.0.5 --hash=sha256:0000000000000000000000000000000000000000000000000000000000000000
+git+https://example.invalid/team/tool.git#egg=internal-tool
